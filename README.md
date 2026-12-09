@@ -22,6 +22,8 @@ A minimalist five-in-a-row game on a practically infinite board — in the brows
 
 [**▶ Play now**](https://stanleyll0yd.github.io/infinite-five/)
 
+[Official game page](https://stanleyll0yd.github.io/en/apps/infinite-five/)
+
 </div>
 
 **Infinite Five** keeps the familiar X-and-O idea but removes the limits of a fixed board. Players place marks on an unbounded grid, and the first player to connect five or more marks wins.
